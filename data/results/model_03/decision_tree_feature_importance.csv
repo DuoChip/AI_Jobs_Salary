@@ -1,0 +1,169 @@
+feature,importance
+num__years_experience,0.536415251730424
+cat__experience_level_EX,0.09672215598714337
+cat__company_location_India,0.07871985373931409
+cat__company_location_China,0.05997083440303146
+cat__experience_level_EN,0.05663392445746685
+cat__company_size_L,0.035739822178379475
+cat__company_location_Switzerland,0.03092933230543785
+cat__company_location_Norway,0.019474788605227448
+cat__company_location_Denmark,0.01936289069784104
+cat__company_location_United States,0.011998046997844554
+cat__company_location_South Korea,0.007749010635815922
+cat__company_size_S,0.004522520156895233
+cat__company_location_Austria,0.0043521783059982085
+cat__company_location_Israel,0.00414754064063376
+cat__company_location_Finland,0.003984998257187738
+cat__company_size_M,0.0036964337170640104
+cat__company_location_Ireland,0.0033512700529941793
+cat__company_location_Japan,0.002631133136284138
+cat__company_location_United Kingdom,0.0018541609033371777
+cat__company_location_Netherlands,0.0016255500627751721
+cat__company_location_France,0.001559732373023272
+cat__company_location_Singapore,0.0014899899760548656
+num__job_description_length,0.0014496952131329056
+cat__company_location_Canada,0.0014472562164709502
+num__days_to_deadline,0.0014146670761477863
+num__benefits_score,0.0014102301518665126
+cat__company_location_Australia,0.0009496158782465112
+cat__company_location_Germany,0.0009019647894701153
+cat__company_location_Sweden,0.0008834298089781349
+num__deadline_dayofweek,0.0004609129257486183
+cat__employment_type_CT,0.0004602078191083187
+num__deadline_month,0.00035396545615959786
+num__has_pytorch,0.00028415886482578413
+num__posting_month,0.00028412185511277044
+num__has_sql,0.00027226636089579964
+num__has_git,0.0002169737902051397
+num__posting_dayofweek,0.0001836531808814834
+num__skill_count,0.00017931511281289248
+num__remote_ratio,0.00017221090926678495
+cat__employment_type_PT,0.00016666441425065872
+cat__employment_type_FL,0.0001377943152974755
+cat__education_required_PhD,0.00012116097062083146
+num__has_tableau,0.000113499381290501
+cat__job_title_Research Scientist,9.723401553639739e-05
+num__has_deep_learning,9.682779265231083e-05
+num__has_scala,8.688426220723291e-05
+num__deadline_year,7.951343239600173e-05
+cat__employee_residence_Singapore,6.628895620424216e-05
+cat__employment_type_FT,6.011036338740573e-05
+cat__education_required_Bachelor,5.9561008365230344e-05
+num__has_python,5.87750416497949e-05
+num__has_mlops,5.312873403133274e-05
+cat__employee_residence_Finland,5.120711593847278e-05
+num__has_kubernetes,4.95368344920643e-05
+cat__employee_residence_Sweden,4.375638267207409e-05
+num__has_data_visualization,4.253252552171458e-05
+cat__employee_residence_Austria,4.0656691187530854e-05
+cat__employee_residence_Canada,3.82206238089921e-05
+cat__employee_residence_United Kingdom,3.6456850063061816e-05
+num__has_gcp,3.5133167964967446e-05
+num__has_java,3.3674345270301556e-05
+num__has_hadoop,3.19212849222159e-05
+cat__employee_residence_Germany,2.6459079027559902e-05
+cat__company_name_DeepTech Ventures,2.490368412248685e-05
+num__has_r,1.8718830785188226e-05
+cat__education_required_Master,1.340748781482278e-05
+num__has_tensorflow,1.2613502034312387e-05
+cat__job_title_AI Consultant,1.2281318634195294e-05
+cat__company_name_Quantum Computing Inc,1.2247395374548432e-05
+cat__education_required_Associate,1.145360884463414e-05
+num__has_computer_vision,1.13118541275079e-05
+cat__employee_residence_South Africa,0.0
+cat__employee_residence_Poland,0.0
+cat__industry_Consulting,0.0
+cat__industry_Automotive,0.0
+cat__employee_residence_Portugal,0.0
+cat__employee_residence_Romania,0.0
+cat__employee_residence_Russia,0.0
+cat__employee_residence_South Korea,0.0
+cat__industry_Education,0.0
+cat__employee_residence_Spain,0.0
+cat__employee_residence_Switzerland,0.0
+cat__employee_residence_Thailand,0.0
+cat__employee_residence_Turkey,0.0
+cat__employee_residence_Ukraine,0.0
+cat__employee_residence_United States,0.0
+cat__employee_residence_Vietnam,0.0
+cat__company_name_Advanced Robotics,0.0
+cat__industry_Energy,0.0
+cat__company_name_Smart Analytics,0.0
+cat__industry_Transportation,0.0
+cat__industry_Telecommunications,0.0
+cat__industry_Technology,0.0
+cat__industry_Retail,0.0
+cat__industry_Real Estate,0.0
+cat__industry_Media,0.0
+cat__industry_Manufacturing,0.0
+cat__industry_Healthcare,0.0
+cat__company_name_Algorithmic Solutions,0.0
+cat__company_name_Autonomous Tech,0.0
+cat__industry_Government,0.0
+cat__industry_Gaming,0.0
+cat__company_name_Cloud AI Solutions,0.0
+cat__employee_residence_Norway,0.0
+cat__company_name_Cognitive Computing,0.0
+cat__company_name_DataVision Ltd,0.0
+cat__company_name_Digital Transformation LLC,0.0
+cat__company_name_Future Systems,0.0
+cat__company_name_Machine Intelligence Group,0.0
+cat__company_name_Neural Networks Co,0.0
+cat__company_name_Predictive Systems,0.0
+cat__company_name_AI Innovations,0.0
+cat__industry_Finance,0.0
+cat__employee_residence_Philippines,0.0
+cat__employee_residence_Australia,0.0
+cat__employee_residence_Nigeria,0.0
+cat__experience_level_SE,0.0
+cat__job_title_Robotics Engineer,0.0
+cat__job_title_Principal Data Scientist,0.0
+cat__job_title_NLP Engineer,0.0
+cat__job_title_Machine Learning Researcher,0.0
+cat__job_title_Machine Learning Engineer,0.0
+cat__job_title_ML Ops Engineer,0.0
+cat__job_title_Head of AI,0.0
+cat__job_title_Deep Learning Engineer,0.0
+cat__job_title_Data Scientist,0.0
+cat__job_title_Data Engineer,0.0
+cat__job_title_Data Analyst,0.0
+cat__job_title_Computer Vision Engineer,0.0
+cat__job_title_Autonomous Systems Engineer,0.0
+cat__job_title_AI Specialist,0.0
+cat__job_title_AI Software Engineer,0.0
+cat__job_title_AI Research Scientist,0.0
+cat__job_title_AI Product Manager,0.0
+cat__job_title_AI Architect,0.0
+num__has_nlp,0.0
+num__has_azure,0.0
+num__has_spark,0.0
+num__has_linux,0.0
+num__posting_year,0.0
+cat__experience_level_MI,0.0
+cat__employee_residence_Argentina,0.0
+cat__employee_residence_New Zealand,0.0
+cat__employee_residence_Belgium,0.0
+cat__employee_residence_Netherlands,0.0
+cat__employee_residence_Mexico,0.0
+cat__employee_residence_Malaysia,0.0
+cat__employee_residence_Luxembourg,0.0
+cat__employee_residence_Latvia,0.0
+cat__employee_residence_Kenya,0.0
+cat__employee_residence_Japan,0.0
+cat__employee_residence_Italy,0.0
+cat__employee_residence_Israel,0.0
+cat__employee_residence_Ireland,0.0
+cat__employee_residence_Indonesia,0.0
+cat__employee_residence_India,0.0
+cat__employee_residence_Hungary,0.0
+cat__employee_residence_Ghana,0.0
+cat__employee_residence_France,0.0
+cat__employee_residence_Estonia,0.0
+cat__employee_residence_Egypt,0.0
+cat__employee_residence_Denmark,0.0
+cat__employee_residence_Czech Republic,0.0
+cat__employee_residence_Colombia,0.0
+cat__employee_residence_China,0.0
+cat__employee_residence_Chile,0.0
+cat__employee_residence_Brazil,0.0
+cat__company_name_TechCorp Inc,0.0
