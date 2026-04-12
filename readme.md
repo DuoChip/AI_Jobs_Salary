@@ -84,6 +84,14 @@ Hai file có cấu trúc gần giống nhau, được gộp lại để phục v
 │   ├── 02_preprocessing_and_split.ipynb
 │   └── 03_train_validate_test.ipynb
 └── dashboard
+│   ├── dashboard.png
+│   └── Link Tableau Dashboard
+└── report
+│   └── report_datamining.pdf
+└── slides
+    └── slides_dataming.pdf
+
+
 ```
 
 ### Ý nghĩa các thư mục
